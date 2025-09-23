@@ -16,7 +16,7 @@ This project is a Python application designed for translation tasks. It is struc
 ### Installation
 1. Clone the repository:
    ```sh
-   git clone https://github.com/yourusername/traduction_Py2.git
+   git clone https://github.com/AmineGh26/Translation-Ai.git
    cd traduction_Py2
    ```
 2. Install dependencies (using [uv](https://github.com/astral-sh/uv) or pip):
@@ -42,6 +42,7 @@ traduction_Py2/
 ├── .python-version   # Python version specification
 └── README.md         # Project documentation
 ```
+
 
 
 
